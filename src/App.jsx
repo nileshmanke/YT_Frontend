@@ -97,7 +97,7 @@ function App() {
     setIsLoading(true)
     setError('')
     try {
-      const res = await fetch('http://localhost:3000/api/video-id', {
+      const res = await fetch('https://yt-comments-backend-server.onrender.com/api/video-id', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ videoId: videoId.trim() }),
